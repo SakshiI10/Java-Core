@@ -38,7 +38,6 @@ public class b2_methodsTypes {
 
     public static void main(String[] args) {
         // Instance Method Call
-        
         b2_methodsTypes obj = new b2_methodsTypes();  // Create object
         obj.display();  // Call 
 
