@@ -1,6 +1,7 @@
 // When we run a Java program, we can give extra information right after the program name. This extra information is called command-line arguments.
 // It is used because it allows us to provide input at runtime without modifying the whole program.
 // args[] = input from outside the program (command line).
+// String[] args is an array of Strings that stores the arguments passed while running the program.
 
 class b3_args {
     public static void main(String[] args)
