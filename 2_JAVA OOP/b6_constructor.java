@@ -36,7 +36,7 @@ class Person{
 public class b6_constructor { 			// It contains the main method (the entry point)
 	public static void main(String[] args) {
 		// Default and Non Parameterize Constructor call
-        Person per1=new Person(); 	// per1(object) is an instance of the Person class and default constructor(Person()) is called here.
+        Person per1=new Person(); 	// per1 is an object (instance) of the Person class and default constructor(Person()) is called here.
 
 		// Parameterized constructor
 		// Person per1=new Person("Sakshi", 23);
