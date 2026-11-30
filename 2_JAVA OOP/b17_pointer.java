@@ -5,7 +5,7 @@ class Person {
     int age = 23;
 }
 
-public class b16_pointer {
+public class b17_pointer {
     public static void main(String[] args) {
         Person obj = new Person();
         System.out.println(obj.age);
