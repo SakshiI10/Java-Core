@@ -6,7 +6,6 @@
 class b3_args {
     public static void main(String[] args)
     {
-        // Checking if length of args array is greater than 0
         if (args.length > 0) {
             System.out.println("The command line" + " arguments are:");
 

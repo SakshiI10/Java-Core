@@ -1,5 +1,5 @@
 // Multiple Inheritance: Multiple inheritance means a class can inherit features from more than one parent class. 
-// Java doesn't support Multiple inheritance because if classes have same named methods in it, then it would cause ambiguity and extended class whould get confused about whom to inherit.
+// Java doesn't support Multiple inheritance because if classes have same named methods in it, then it would cause ambiguity and extended class would get confused about whom to inherit.
 
 
 // Interface 1

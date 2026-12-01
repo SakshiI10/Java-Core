@@ -1,4 +1,4 @@
-// A constructor in Java is a special method that is used to initialize objects. The constructor is called when an object of a class is created. It can be used to set initial values for object attributes.
+// A constructor in Java is a special class member used to initialize objects.
 
 // Constructor name must be same as its class name.
 // A constructor must have no return type.
@@ -33,10 +33,9 @@ class Person{
 	}
 }
 
-public class b6_constructor { 			// It contains the main method (the entry point)
+public class b6_constructor { 		
 	public static void main(String[] args) {
-		// Default and Non Parameterize Constructor call
-        Person per1=new Person(); 	// per1 is an object (instance) of the Person class and default constructor(Person()) is called here.
+        Person per1=new Person(); 	
 
 		// Parameterized constructor
 		// Person per1=new Person("Sakshi", 23);

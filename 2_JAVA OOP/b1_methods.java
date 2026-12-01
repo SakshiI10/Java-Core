@@ -1,6 +1,6 @@
 // Java Methods are blocks of code that perform a specific task. Methods are similar to functions and expose the behavior of objects. It must be declared within a class.
 
-// <access_modifier> <static: keyword> <return_type> <method_name> ( list_of_parameters)
+// <access_modifier> <static: keyword> <return_type> <method_name> (list_of_parameters)
 // {
 //     //body
 // }

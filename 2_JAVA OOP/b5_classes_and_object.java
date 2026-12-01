@@ -1,8 +1,8 @@
-// A class can be defined as a blueprint from which you can create an individual object. Class doesn't consume any space. 
+// A class is a blueprint from which you can create an individual object. Class doesn't consume any space. 
 // There can be only one public class, and the name of the class should be same as the file name.
 
 // Method 2: By creating another class:
-class Person{                                   // Another method in the file that is not public.
+class Person{                                   
     String name;
     int age;
     void input (String n, int a){
@@ -20,7 +20,7 @@ public class b5_classes_and_object {            // The one and only public class
     // String name;
     // int age;
 
-    public static void main(String[] args){     // main method
+    public static void main(String[] args){     
         // b5_classes_and_object obj=new b5_classes_and_object();
         // obj.name="Sakshi";
         // obj.age=23;

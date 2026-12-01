@@ -1,4 +1,4 @@
-// Abstraction using Interface: It's a mechanism to achieve the abstraction. There can be only abstract methods in the in the interface. It is also used to achieve multiple inheritance in Java.
+// Abstraction using Interface: It's a mechanism to achieve the abstraction. There can be only abstract, default, static and private methods in the interface. It is also used to achieve multiple inheritance in Java.
 // Methods inside interface are public and abstract.
 
 interface A {
